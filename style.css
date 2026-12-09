@@ -649,3 +649,9 @@ mark{background:linear-gradient(transparent 55%,#FFD3E3 55%);color:inherit}
 .about-org--dark{border-left-color:#111}
 .about-org--dark small{color:#4A4160}
 @media (max-width:640px){.dl-grid b{font-size:13px}}
+@media (max-width:640px){
+  .ig--dl .ig__sub{font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .ig--dl .ig__foot{display:none}
+  .dl-grid div{padding:8px 10px}
+  .dl-grid small{font-size:11px}
+}
