@@ -631,3 +631,21 @@ mark{background:linear-gradient(transparent 55%,#FFD3E3 55%);color:inherit}
 
 .dot--logo{overflow:hidden;padding:0}
 .dot--logo img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* distinction lab post */
+.slide.ig--video{padding:0;background:#000!important;justify-content:center}
+.slide.ig--video video{width:100%;height:100%;object-fit:contain;background:#000}
+.ig--dl{background:radial-gradient(circle at 85% 10%,#3A3F4B,transparent 55%),#111318!important;color:#fff}
+.ig--dl .ig__kicker{color:#C9D1DC}
+.ig--dl .ig__sub{color:#C9D1DC}
+.ig--dl .ig__h span{background:linear-gradient(90deg,#E9EEF5,#9AA4B2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ig--dl .ig__foot{color:#9AA4B2}
+.dl-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dl-grid div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:10px 12px}
+.dl-grid b{display:block;font-size:14px}
+.dl-grid small{font-size:12px;color:#C9D1DC}
+.ig--dlrole{background:linear-gradient(160deg,#EEF1F5,#FFF6EE)!important}
+.dl-steps li{grid-template-columns:40px 1fr}
+.about-org--dark{border-left-color:#111}
+.about-org--dark small{color:#4A4160}
+@media (max-width:640px){.dl-grid b{font-size:13px}}

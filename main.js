@@ -117,6 +117,13 @@
     });
   });
 
+  /* ---------- play post videos only while visible ---------- */
+  const vidIO = new IntersectionObserver(es => es.forEach(en => {
+    const v = en.target;
+    if (en.isIntersecting && !reduce) v.play().catch(() => {}); else v.pause();
+  }), { threshold: 0.5 });
+  $$('.ig--video video').forEach(v => vidIO.observe(v));
+
   /* ---------- studio grid ---------- */
   const shots = [
     ['seuxe-09', 'post office mornings'], ['seuxe-13', 'áo dài season'], ['seuxe-06', 'temple light'],
